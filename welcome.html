@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRU - Student Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #003b70;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(0, 59, 112, 0.8),
+                rgba(0, 59, 112, 0.8)
+            );
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #003b70;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #003b70;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #005ca8;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: #00284d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SRU</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Courses</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to SRU</h2>
+        <p>Student Portal & University Information</p>
+    </section>
+
+    <div class="container">
+
+        <h2 style="text-align:center; margin-bottom:30px;">
+            Student Services
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Courses</h3>
+                <p>View available courses and programs.</p>
+                <a href="#" class="btn">View Courses</a>
+            </div>
+
+            <div class="card">
+                <h3>Results</h3>
+                <p>Check your examination results.</p>
+                <a href="#" class="btn">View Results</a>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>Check your attendance information.</p>
+                <a href="#" class="btn">Check Attendance</a>
+            </div>
+
+            <div class="card">
+                <h3>Notices</h3>
+                <p>View the latest university announcements.</p>
+                <a href="#" class="btn">View Notices</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SRU. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
